@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="HIMEHINA 官方集换卡随机配对，同人娱乐工具。" />
+    <title>HIMEHINA Random Pair</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="site-header">
+        <p class="eyebrow">OFFICIAL TRADING CARD · FAN TOOL</p>
+        <h1><span>HIME</span><span>HINA</span> <em>Random Pair</em></h1>
+        <p class="intro">随机抽取两张卡牌，组成今日的 HIMEHINA 配对。</p>
+      </header>
+
+      <section class="controls" aria-label="抽卡设置">
+        <div class="pool-picker">
+          <label for="pool-select">卡池</label>
+          <select id="pool-select">
+            <option value="all">全部</option>
+            <option value="vol1">第一弹：Bubblin × Bubblin</option>
+            <option value="vol2">第二弹：The World of Parallels</option>
+          </select>
+        </div>
+        <div class="control-actions">
+          <button id="draw-button" class="button button-primary" type="button">随机抽卡</button>
+          <button id="reset-button" class="button button-quiet" type="button">重置</button>
+        </div>
+      </section>
+
+      <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+
+      <section class="pair-stage" aria-label="当前随机配对">
+        <article class="card-column">
+          <div class="card-frame" id="left-card-frame">
+            <div class="card-flipper">
+              <div class="card-face card-back" aria-hidden="true"><span>H×H</span></div>
+              <div class="card-face card-front">
+                <img id="left-image" src="assets/placeholder-card.svg" alt="左侧卡牌占位图" />
+              </div>
+            </div>
+            <button class="card-hit-area" id="left-card-hit" type="button" aria-label="点击左侧卡牌可跳过动画"></button>
+          </div>
+          <div class="card-caption"><span id="left-series">等待抽取</span><strong id="left-number">—</strong></div>
+          <span class="lock-badge" id="left-lock-badge">已锁定</span>
+          <div class="card-actions">
+            <button class="button button-small" id="left-lock" type="button">锁定</button>
+            <button class="button button-small button-outline" id="left-redraw" type="button">重抽左侧</button>
+          </div>
+        </article>
+
+        <div class="pair-mark" aria-hidden="true">×</div>
+
+        <article class="card-column">
+          <div class="card-frame" id="right-card-frame">
+            <div class="card-flipper">
+              <div class="card-face card-back" aria-hidden="true"><span>H×H</span></div>
+              <div class="card-face card-front">
+                <img id="right-image" src="assets/placeholder-card.svg" alt="右侧卡牌占位图" />
+              </div>
+            </div>
+            <button class="card-hit-area" id="right-card-hit" type="button" aria-label="点击右侧卡牌可跳过动画"></button>
+          </div>
+          <div class="card-caption"><span id="right-series">等待抽取</span><strong id="right-number">—</strong></div>
+          <span class="lock-badge" id="right-lock-badge">已锁定</span>
+          <div class="card-actions">
+            <button class="button button-small" id="right-lock" type="button">锁定</button>
+            <button class="button button-small button-outline" id="right-redraw" type="button">重抽右侧</button>
+          </div>
+        </article>
+      </section>
+
+      <footer class="site-footer">
+        <p>本项目为非官方、非商业性质的 HIMEHINA 同人娱乐工具。</p>
+        <a href="https://spc.himehina.jp/officialcard" target="_blank" rel="noreferrer">官方集换卡网站</a>
+      </footer>
+    </main>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+.DS_Store
+Thumbs.db
+
+# Local development output and temporary files
+node_modules/
+work/
+tmp/
+*.log
+*.tmp
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local editor and agent metadata
+.vscode/
+.idea/
+.codex/
+.agents/
+
+# Local environment files
+.env
+.env.*
+!.env.example
