@@ -151,7 +151,7 @@
     "series": "第一弹：Bubblin × Bubblin",
     "number": "022",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/22.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol1-023",
@@ -256,28 +256,28 @@
     "series": "第一弹：Bubblin × Bubblin",
     "number": "037",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/37.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol1-038",
     "series": "第一弹：Bubblin × Bubblin",
     "number": "038",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/38.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol1-039",
     "series": "第一弹：Bubblin × Bubblin",
     "number": "039",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/39.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol1-040",
     "series": "第一弹：Bubblin × Bubblin",
     "number": "040",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/40.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol1-041",
@@ -431,7 +431,7 @@
     "series": "第一弹：Bubblin × Bubblin",
     "number": "062",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/62.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol1-063",
@@ -536,28 +536,28 @@
     "series": "第一弹：Bubblin × Bubblin",
     "number": "077",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/77.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol1-078",
     "series": "第一弹：Bubblin × Bubblin",
     "number": "078",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/78.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol1-079",
     "series": "第一弹：Bubblin × Bubblin",
     "number": "079",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/79.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol1-080",
     "series": "第一弹：Bubblin × Bubblin",
     "number": "080",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/80.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol2-001",
@@ -830,7 +830,7 @@
     "series": "第二弹：The World of Parallels",
     "number": "039",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/parallels-039.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol2-040",
@@ -1054,69 +1054,69 @@
     "series": "第二弹：The World of Parallels",
     "number": "071",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/parallels-071.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol2-072",
     "series": "第二弹：The World of Parallels",
     "number": "072",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/parallels-072.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol2-073",
     "series": "第二弹：The World of Parallels",
     "number": "073",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/parallels-073.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol2-074",
     "series": "第二弹：The World of Parallels",
     "number": "074",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/parallels-074.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol2-075",
     "series": "第二弹：The World of Parallels",
     "number": "075",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/parallels-075.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol2-076",
     "series": "第二弹：The World of Parallels",
     "number": "076",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/parallels-076.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol2-077",
     "series": "第二弹：The World of Parallels",
     "number": "077",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/parallels-077.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol2-078",
     "series": "第二弹：The World of Parallels",
     "number": "078",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/parallels-078.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol2-079",
     "series": "第二弹：The World of Parallels",
     "number": "079",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/parallels-079.webp",
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "vol2-080",
     "series": "第二弹：The World of Parallels",
     "number": "080",
     "image": "https://spc.himehina.jp/officialcard/cards/thumb/parallels-080.webp",
-    "enabled": true
+    "enabled": false
   }
 ]
